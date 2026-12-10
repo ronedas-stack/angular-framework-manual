@@ -336,7 +336,7 @@ kbd {
 .pie p { margin: .2em 0; }
 
 /* ---------- Navegación anterior / siguiente (botones «Saber más») ---------- */
-.prev-next { display: flex; justify-content: space-between; gap: 16px; margin-top: 48px; }
+.atras-siguiente { display: flex; justify-content: space-between; gap: 16px; margin-top: 48px; }
 .pn {
   flex: 1; max-width: 48%;
   border: 1px solid var(--primario); border-radius: 8px;
@@ -442,7 +442,7 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 /* ---------- Impresión / PDF ---------- */
 @media print {
   body { background: #fff; padding: 0; }
-  .cabecera, .prev-next, .pie, .toc, .volver-arriba, #progreso, .copiar { display: none !important; }
+  .cabecera, .atras-siguiente, .pie, .toc, .volver-arriba, #progreso, .copiar { display: none !important; }
   .layout { display: block; }
   .contenido { padding: 0; max-width: none; box-shadow: none; }
   pre { white-space: pre-wrap; break-inside: avoid; box-shadow: none; }

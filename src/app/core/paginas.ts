@@ -19,5 +19,11 @@ export const PAGINAS: Pagina[] = [
     titulo: 'Inicio',
     resumen: 'Portada del tutorial.',
     cargar: () => import('../paginas/portada/portada').then((m) => m.Portada)
+  },
+  {
+    ruta: 'justificacion',
+    titulo: '1. Justificación',
+    resumen: 'Para qué sirve Angular, aplicaciones, lenguajes y prerrequisitos.',
+    cargar: () => import('../paginas/justificacion/justificacion').then((m) => m.Justificacion)
   }
 ];
