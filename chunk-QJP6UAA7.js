@@ -1,0 +1,1 @@
+var i=[{ruta:"",titulo:"Inicio",resumen:"Portada del tutorial.",cargar:()=>import("./chunk-HG6JOZMK.js").then(r=>r.Portada)},{ruta:"justificacion",titulo:"1. Justificaci\xF3n",resumen:"Para qu\xE9 sirve Angular, aplicaciones, lenguajes y prerrequisitos.",cargar:()=>import("./chunk-6MINAFYF.js").then(r=>r.Justificacion)}];export{i as a};
