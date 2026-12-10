@@ -1,12 +1,13 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+//Importamos la cabecera y el pie de página para que estén disponibles en la plantilla del componente raíz
+import { Cabecera } from './paginas/cabecera/cabecera';
+import { Pie } from './paginas/pie/pie';
 
 @Component({
-  imports: [RouterOutlet],
   selector: 'app-root',
-  styleUrl: './app.css',
+  imports: [RouterOutlet, Cabecera, Pie],
   templateUrl: './app.html',
+  styleUrl: './app.css'
 })
-export class App {
-  protected readonly title = signal('angular-framework-manual');
-}
+export class App {}

@@ -1,0 +1,23 @@
+import { Type } from '@angular/core';
+
+
+export interface Pagina {
+  /** Ruta sin la barra inicial ('' es la portada) */
+  ruta: string;
+  /** Texto del menú*/
+  titulo: string;
+  /** Descripción de la portada */
+  resumen: string;
+  /** Carga diferida del componente de la página */
+  cargar: () => Promise<Type<unknown>>;
+}
+
+/** Páginas publicadas, en el orden de lectura del tutorial */
+export const PAGINAS: Pagina[] = [
+  {
+    ruta: '',
+    titulo: 'Inicio',
+    resumen: 'Portada del tutorial.',
+    cargar: () => import('../paginas/portada/portada').then((m) => m.Portada)
+  }
+];
