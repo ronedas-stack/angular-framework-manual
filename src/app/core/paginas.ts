@@ -25,5 +25,11 @@ export const PAGINAS: Pagina[] = [
     titulo: '1. Justificación',
     resumen: 'Para qué sirve Angular, aplicaciones, lenguajes y prerrequisitos.',
     cargar: () => import('../paginas/justificacion/justificacion').then((m) => m.Justificacion)
+  },
+   {
+    ruta: 'instalacion',
+    titulo: '2. Instalación',
+    resumen: 'Node.js, Angular CLI, versiones, rutas y variables de entorno.',
+    cargar: () => import('../paginas/instalacion/instalacion').then((m) => m.Instalacion)
   }
 ];
