@@ -37,5 +37,11 @@ export const PAGINAS: Pagina[] = [
     titulo: '3. Primeros pasos',
     resumen: 'Crear el proyecto y mostrar un «Hola Mundo» en el navegador.',
     cargar: () => import('../paginas/primeros-pasos/primeros-pasos').then((m) => m.PrimerosPasos)
+  },
+   {
+    ruta: 'utilizacion',
+    titulo: '4. Utilización',
+    resumen: 'Una aplicación base de tareas: componentes, servicio y rutas.',
+    cargar: () => import('../paginas/utilizacion/utilizacion').then((m) => m.Utilizacion)
   }
 ];

@@ -1,0 +1,36 @@
+<div class="barra">
+  <span><i class="bi bi-check2-square" aria-hidden="true"></i> Gestor de tareas</span>
+  <span class="insignia" title="Tareas pendientes">{{ pendientes() }}</span>
+</div>
+
+<form class="nueva" (submit)="anadir($event, campo)">
+  <input #campo placeholder="¿Qué tienes que hacer?" aria-label="Nueva tarea">
+  <button type="submit"><i class="bi bi-plus-lg" aria-hidden="true"></i> Añadir</button>
+</form>
+
+@if (pendientes() > 0) {
+  <p class="resumen">Te quedan <strong>{{ pendientes() }}</strong> tareas pendientes.</p>
+} @else {
+  <p class="resumen">¡Todo hecho! 🎉</p>
+}
+
+<ul class="lista">
+  @for (tarea of tareas(); track tarea.id) {
+    <li [class.hecha]="tarea.hecha">
+      <label>
+        <input type="checkbox" [checked]="tarea.hecha" (change)="alternar(tarea.id)">
+        {{ tarea.titulo }}
+      </label>
+      <button type="button" class="borrar" [attr.aria-label]="'Eliminar ' + tarea.titulo"
+              (click)="eliminar(tarea.id)">
+        <i class="bi bi-x-lg" aria-hidden="true"></i>
+      </button>
+    </li>
+  } @empty {
+    <li class="vacia">No hay tareas. ¡Añade la primera!</li>
+  }
+</ul>
+
+<button type="button" class="restaurar" (click)="restaurar()">
+  <i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i> Restaurar ejemplo
+</button>
