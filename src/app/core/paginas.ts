@@ -43,5 +43,11 @@ export const PAGINAS: Pagina[] = [
     titulo: '4. Utilización',
     resumen: 'Una aplicación base de tareas: componentes, servicio y rutas.',
     cargar: () => import('../paginas/utilizacion/utilizacion').then((m) => m.Utilizacion)
+  },
+   {
+    ruta: 'funcionamiento',
+    titulo: '5. Funcionamiento',
+    resumen: 'Ficheros, plantillas, signals, DI, compilación y despliegue.',
+    cargar: () => import('../paginas/funcionamiento/funcionamiento').then((m) => m.Funcionamiento)
   }
 ];
