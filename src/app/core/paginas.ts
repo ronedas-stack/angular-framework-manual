@@ -31,5 +31,11 @@ export const PAGINAS: Pagina[] = [
     titulo: '2. Instalación',
     resumen: 'Node.js, Angular CLI, versiones, rutas y variables de entorno.',
     cargar: () => import('../paginas/instalacion/instalacion').then((m) => m.Instalacion)
+  },
+    {
+    ruta: 'primeros-pasos',
+    titulo: '3. Primeros pasos',
+    resumen: 'Crear el proyecto y mostrar un «Hola Mundo» en el navegador.',
+    cargar: () => import('../paginas/primeros-pasos/primeros-pasos').then((m) => m.PrimerosPasos)
   }
 ];

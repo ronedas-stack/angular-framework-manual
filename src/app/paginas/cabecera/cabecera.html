@@ -3,6 +3,16 @@
   Tutorial de Angular
 </a>
 
+<div class="herramientas">
+  <button id="btn-tema" type="button" title="Cambiar tema claro/oscuro" (click)="tema.alternar()">
+    @if (tema.oscuro()) {
+      <i class="bi bi-sun-fill" aria-hidden="true"></i> Modo claro
+    } @else {
+      <i class="bi bi-moon-stars-fill" aria-hidden="true"></i> Modo oscuro
+    }
+  </button>
+</div>
+
 <div class="nav-menu">
   <button class="menu-toggle" type="button" aria-controls="menu-lateral" aria-label="Abrir el menú"
           [attr.aria-expanded]="abierto()" (click)="alternar()">

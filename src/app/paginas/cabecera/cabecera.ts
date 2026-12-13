@@ -1,6 +1,7 @@
 import { Component, ElementRef, inject, signal } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
 import { PAGINAS } from '../../core/paginas';
+import { Tema } from '../../core/tema';
 
 @Component({
   selector: 'app-cabecera',
@@ -15,6 +16,7 @@ import { PAGINAS } from '../../core/paginas';
 })
 export class Cabecera {
   private readonly elemento = inject<ElementRef<HTMLElement>>(ElementRef);
+  protected readonly tema = inject(Tema);
 
   /** ¿Está desplegado el menú hamburguesa? */
   protected readonly abierto = signal(false);
