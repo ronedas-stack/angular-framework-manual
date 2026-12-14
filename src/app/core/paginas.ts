@@ -49,5 +49,11 @@ export const PAGINAS: Pagina[] = [
     titulo: '5. Funcionamiento',
     resumen: 'Ficheros, plantillas, signals, DI, compilación y despliegue.',
     cargar: () => import('../paginas/funcionamiento/funcionamiento').then((m) => m.Funcionamiento)
+  },
+    {
+    ruta: 'conclusiones',
+    titulo: '6. Conclusiones',
+    resumen: 'Alcance del tutorial, objetivos conseguidos y siguientes pasos.',
+    cargar: () => import('../paginas/conclusiones/conclusiones').then((m) => m.Conclusiones)
   }
 ];
